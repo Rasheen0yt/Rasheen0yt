@@ -1,0 +1,9 @@
+gymnasium
+stable-baselines3[extra]
+torch
+mss
+opencv-python
+pyautogui
+keyboard
+numpy
+pypiwin32; sys_platform == 'win32'
